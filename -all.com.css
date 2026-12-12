@@ -1,0 +1,23 @@
+/* nord-dark */
+body, html {
+  background-color: #2e3440 !important;
+  color: #eceff4 !important;
+}
+
+/* nord-surface */
+.card, .container, .panel, article,
+main, section, .post, .comment,
+table, .sidebar, nav, header, footer {
+  background-color: #3b4252 !important;
+}
+
+/* nord-accents */
+a, .btn, button, .primary,
+.highlight, .tag, .badge {
+  color: #88c0d0 !important;
+}
+
+code, pre, .code {
+  background-color: #434c5e !important;
+  color: #8fbcbb !important;
+}

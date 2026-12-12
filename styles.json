@@ -1,5 +1,11 @@
 {
   "website": {
+    "-all.com.css": {
+  "nord-dark": "body, html { background-color: #2e3440 !important; color: #eceff4 !important; }",
+  "nord-surface": "article, main, section, .card, .container, .panel, .post, .comment, table, .sidebar, nav, header, footer { background-color: #3b4252 !important; }",
+  "nord-accents": "a, .btn, button, .primary, .highlight, .tag, .badge { color: #88c0d0 !important; }",
+  "nord-code": "code, pre, .code { background-color: #434c5e !important; color: #8fbcbb !important; }"
+    }
     "+adobe.com.css": {
       "transparency": "html, body, nav, header, .app-root, #pass-sidebar, #main, #content, section, #root > div, #root > div > div, #root > div > div > div > div > div, [data-testid=\"home-container\"], [data-testid=\"home-container\"] > div, [data-testid=\"home-container\"] > div > div > div, [data-test-id=\"table-view-row-wrapper\"] {\n  background-color: transparent !important;\n  background: none !important;\n  border: none !important;\n  box-shadow: none !important;\n  transition:\n    background-color 0.5s ease-in-out,\n    background 0.5s ease-in-out,\n    border 0.5s ease-in-out,\n    box-shadow 0.5s ease-in-out !important;\n}"
     },
